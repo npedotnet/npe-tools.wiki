@@ -11,7 +11,7 @@ fill [-i inputfile] -o outputfile -s size [-c character]
 ## Options
 
 |Option|Description|
-|:-:|:-:|
+|:--|:--|
 |**-i** *inputfile*|input file name|
 |**-o** *outputfile*|output file name|
 |**-s** *size*|output file size(max 1GByte)<br>k/m/g<br>ex. **-s 0.5k**|
