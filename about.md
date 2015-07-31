@@ -22,7 +22,7 @@ npe-tools/
 ## Commands
 
 |Command|Description|
-|:-:|:-:|
+|:--|:--|
 |[fill](fill.md)|creating a random binary file or creating a binary file filled with specific character.|
 |[imgconv](imgconv.md)|image converter|
 |[rsrcconv](rsrcconv.md)|resource converter|
