@@ -11,7 +11,7 @@ rsrcconv -i inputfile [-o outputfile] -car/-cstr/-jstr/-b64 [-0/-nt]
 ## Options
 
 |Option|Description|
-|:-|:-|
+|:-:|:-:|
 |**-i** *inputfile*|input file name|
 |**-o** *outputfile*|output file name|
 |**-car**|C-Language array|
