@@ -38,8 +38,12 @@ chmod u+x init-npe-tools.sh
 ## Commands
 
 |Command|Description|
+<<<<<<< HEAD
 |:-:|:-:|
 |[bag](bag.md)|.bag file encoder|
+=======
+|:--|:--|
+>>>>>>> 6239f00706f2dbce887de91000fc942727b9c9a4
 |[fill](fill.md)|creating a random binary file or creating a binary file filled with specific character.|
 |[imgconv](imgconv.md)|image converter|
 |[rsrcconv](rsrcconv.md)|resource converter|
